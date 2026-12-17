@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Новостройки Пхукета и Паттайи от застройщиков: фильтры по цене, площади, сроку сдачи, первому взносу и расстоянию до моря.">
+<title>Каталог недвижимости в Таиланде — Lava Property</title>
+<link rel="canonical" href="https://lavaproperty.com/ru/catalog/">
+<link rel="alternate" hreflang="ru" href="https://lavaproperty.com/ru/catalog/">
+<link rel="alternate" hreflang="en" href="https://lavaproperty.com/en/catalog/">
+<link rel="alternate" hreflang="x-default" href="https://lavaproperty.com/ru/catalog/">>
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lavaproperty.com/ru/catalog/">
+<meta property="og:title" content="Каталог недвижимости в Таиланде — Lava Property">
+<meta property="og:description" content="Новостройки Пхукета и Паттайи от застройщиков: фильтры по цене, площади, сроку сдачи, первому взносу и расстоянию до моря.">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Lava Property">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FAF9F6;
+  --bg-alt:#FFFFFF;
+  --text:#2B2925;
+  --text-2:#6B6864;
+  --caption:#7D7A72;
+  --hair:#E3E1DA;
+  --hair-in:#EDEBE4;
+  --accent:#0F5C43;
+  --accent-hover:#0B4433;
+  --accent-tint:#E6F0EC;
+  --accent-line:#E6F0EC;
+  --accent-mid:#8FB3A5;
+  --dark:#26241F;
+  --accent-dark:#5FA98C;
+  --ph:#DEDCD4;
+  --header-h:64px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Manrope',system-ui,sans-serif;font-weight:400;
+  background:var(--bg);color:var(--text);font-size:15px;line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1360px;margin:0 auto;padding:0 32px}
+
+/* ---------- header ---------- */
+.header{position:sticky;top:0;z-index:60;height:var(--header-h);background:var(--bg-alt);border-bottom:1px solid var(--hair)}
+.header-in{height:100%;display:flex;align-items:center;gap:36px}
+.logo{font-size:17px;letter-spacing:.06em}
+.logo b{font-weight:500}
+.logo span{color:var(--accent);font-weight:500}
+.nav{display:flex;gap:24px;margin-left:auto;font-size:14px;color:var(--text-2)}
+.nav a:hover{color:var(--accent)}
+.nav a.on{color:var(--accent)}
+.nav .caret{font-size:9px;color:var(--caption);margin-left:4px;vertical-align:1px}
+.header-util{display:flex;align-items:center;gap:16px;font-size:13px;color:var(--text-2);padding-left:22px;border-left:1px solid var(--hair)}
+.fav-link{display:inline-flex;align-items:center;gap:6px}
+.fav-link:hover{color:var(--accent)}
+.fav-link svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.5}
+.fav-count{display:none;min-width:17px;height:17px;padding:0 4px;border-radius:9px;background:var(--accent);color:#fff;font-size:11px;line-height:17px;text-align:center}
+.fav-count.on{display:inline-block}
+.cur{display:flex;gap:7px}
+.cur button{color:var(--caption)}
+.cur button.on{color:var(--text)}
+.cur button:hover{color:var(--accent)}
+
+/* ---------- crumbs + head ---------- */
+.crumbs{font-size:12px;color:var(--caption);padding:20px 0 0}
+.crumbs a:hover{color:var(--accent)}
+.crumbs .sep{padding:0 6px}
+.page-head{padding:10px 0 20px}
+h1{font-size:32px;font-weight:500;letter-spacing:-.022em;line-height:1.15}
+.page-sub{color:var(--text-2);font-size:14px;margin-top:8px;max-width:620px;line-height:1.75}
+
+/* ---------- filters ---------- */
+.filters{background:var(--bg-alt);border:1px solid var(--hair);border-radius:4px;padding:14px 16px}
+.search-row{display:flex;gap:10px;margin-bottom:12px}
+.search{position:relative;flex:1}
+.search input{
+  width:100%;border:1px solid var(--hair);border-radius:3px;background:var(--bg);
+  padding:11px 12px 11px 38px;font:inherit;font-size:14px;color:var(--text);
+}
+.search input::placeholder{color:var(--caption)}
+.search input:focus{outline:none;border-color:var(--accent);background:var(--bg-alt)}
+.search svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);width:15px;height:15px;fill:none;stroke:var(--caption);stroke-width:1.6}
+.sugg{
+  position:absolute;z-index:30;top:calc(100% + 4px);left:0;right:0;
+  background:var(--bg-alt);border:1px solid var(--hair);border-radius:3px;
+  box-shadow:0 6px 18px rgba(43,41,37,.10);overflow:hidden;display:none;
+}
+.sugg.on{display:block}
+.sugg button{display:block;width:100%;text-align:left;padding:10px 13px;font-size:14px}
+.sugg button:hover{background:var(--accent-tint);color:var(--accent)}
+.sugg .s-loc{color:var(--caption);font-size:12.5px;margin-left:7px}
+.sugg .s-empty{padding:12px 13px;font-size:13.5px;color:var(--caption)}
+
+.filter-row{display:grid;grid-template-columns:repeat(4,1fr) auto auto;gap:10px;align-items:end}
+.field{display:flex;flex-direction:column;gap:5px;min-width:0}
+.field label{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--caption)}
+.select{position:relative;border:1px solid var(--hair);border-radius:3px;background:var(--bg-alt)}
+.select:focus-within{border-color:var(--accent)}
+.select select{appearance:none;width:100%;border:none;background:none;padding:9px 30px 9px 11px;font:inherit;font-size:14px;color:var(--text);cursor:pointer;text-overflow:ellipsis}
+.select select:focus{outline:none}
+.select:after{content:"";position:absolute;right:12px;top:50%;width:6px;height:6px;border-right:1px solid var(--text-2);border-bottom:1px solid var(--text-2);transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.btn{border-radius:3px;padding:10px 18px;font-size:14px;white-space:nowrap;transition:background .15s,border-color .15s,color .15s}
+.btn-ghost{border:1px solid var(--hair);color:var(--text-2)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.btn-ghost[aria-expanded="true"]{border-color:var(--accent-line);background:var(--accent-tint);color:var(--accent)}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-hover)}
+.more-filters{display:none;grid-template-columns:repeat(4,1fr);gap:14px 10px;margin-top:14px;padding-top:14px;border-top:1px solid var(--hair-in)}
+.more-filters.open{display:grid}
+.range{display:flex;align-items:center;gap:8px}
+.range input{width:100%;min-width:0;border:1px solid var(--hair);border-radius:3px;background:var(--bg-alt);padding:9px 11px;font:inherit;font-size:14px;color:var(--text)}
+.range input:focus{outline:none;border-color:var(--accent)}
+.range span{font-size:12px;color:var(--caption)}
+.hint{font-size:11px;color:var(--caption);margin-top:4px}
+
+/* ---------- toolbar ---------- */
+.toolbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:18px 0 14px}
+.chips{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin-right:auto}
+.chip{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--accent-line);border-radius:100px;background:var(--accent-tint);padding:5px 11px;font-size:13px;color:var(--accent)}
+.chip button{color:var(--accent-mid);font-size:14px;line-height:1;padding:0 1px}
+.chip button:hover{color:var(--accent)}
+.chip-reset{color:var(--text-2);font-size:13px;border-bottom:1px solid var(--hair);padding-bottom:1px}
+.chip-reset:hover{color:var(--accent);border-color:var(--accent)}
+.tool-right{display:flex;align-items:center;gap:14px}
+.save-search{display:inline-flex;align-items:center;gap:7px;font-size:13px;color:var(--text-2)}
+.save-search:hover{color:var(--accent)}
+.save-search svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.5}
+.sort{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--text-2)}
+
+/* ---------- layout ---------- */
+.catalog{display:grid;grid-template-columns:64fr 36fr;gap:22px;align-items:start;padding-bottom:8px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+
+/* ---------- card ---------- */
+.card{background:var(--bg-alt);border:1px solid var(--hair);border-radius:4px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .15s,box-shadow .15s}
+.card:hover{border-color:var(--accent);box-shadow:0 4px 16px rgba(43,41,37,.07)}
+.card:hover .card-title{color:var(--accent)}
+.card-media{position:relative;aspect-ratio:4/3;background:var(--ph)}
+.ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#C4C1B8;background:repeating-linear-gradient(135deg,#E3E1DA 0 10px,#E3E1DA 10px 20px)}
+.badge-down{position:absolute;top:11px;left:11px;background:rgba(250,249,246,.94);border-radius:3px;padding:5px 10px;font-size:11px;color:var(--accent)}
+.badge-status{position:absolute;right:11px;bottom:11px;background:rgba(250,249,246,.94);border-radius:3px;padding:5px 10px;font-size:11px;color:var(--text)}
+.fav{position:absolute;top:9px;right:9px;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.94);border:1px solid var(--hair);display:flex;align-items:center;justify-content:center;transition:color .15s,border-color .15s}
+.fav svg{width:15px;height:15px;fill:none;stroke:var(--text-2);stroke-width:1.5}
+.fav:hover{border-color:var(--accent)}
+.fav:hover svg{stroke:var(--accent)}
+.fav.on{border-color:var(--accent);background:var(--accent-tint)}
+.fav.on svg{fill:var(--accent);stroke:var(--accent)}
+.card-body{padding:14px 15px 15px;display:flex;flex-direction:column;gap:9px;flex:1}
+.card-loc{font-size:12px;color:var(--caption)}
+.card-title{font-size:17px;font-weight:500;line-height:1.25;letter-spacing:-.01em;transition:color .15s}
+.price-row{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-top:2px}
+.price{font-size:21px;font-weight:500;letter-spacing:-.012em}
+.price-sub{font-size:12px;color:var(--caption);margin-top:-5px}
+.units{display:flex;flex-direction:column;gap:3px;font-size:12.5px;color:var(--text-2)}
+.units span b{font-weight:400;color:var(--text)}
+.params{display:grid;grid-template-columns:1fr 1fr;gap:11px 10px;padding-top:13px;border-top:1px solid var(--hair-in)}
+.params span{display:block;font-size:10.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--caption)}
+.params b{display:block;font-size:13.5px;font-weight:400;color:var(--text);margin-top:3px}
+.dev{font-size:11.5px;color:var(--text-2)}
+.dev:hover{color:var(--accent)}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:12px;border-top:1px solid var(--hair-in)}
+.handover{font-size:12px;color:var(--text-2)}
+.handover em{font-style:normal;color:var(--caption)}
+.msgs{display:flex;gap:6px}
+.msg{width:28px;height:28px;border:1px solid var(--hair);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--text-2);transition:border-color .15s,color .15s,background .15s}
+.msg:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-tint)}
+.msg svg{width:14px;height:14px;fill:currentColor}
+
+/* ---------- skeleton ---------- */
+.sk{background:var(--bg-alt);border:1px solid var(--hair);border-radius:4px;overflow:hidden}
+.sk-img{aspect-ratio:4/3;background:var(--ph)}
+.sk-body{padding:14px 15px 15px;display:flex;flex-direction:column;gap:10px}
+.sk-line{height:11px;border-radius:2px;background:var(--hair-in)}
+.sk-line.w40{width:40%}.sk-line.w70{width:70%}.sk-line.w55{width:55%}.sk-line.w90{width:90%}
+.sk-img,.sk-line{animation:pulse 1.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
+
+/* ---------- empty ---------- */
+.empty{grid-column:1/-1;background:var(--bg-alt);border:1px solid var(--hair);border-radius:4px;padding:38px 34px}
+.empty h3{font-size:20px;font-weight:500;letter-spacing:-.01em}
+.empty p{color:var(--text-2);font-size:14px;margin-top:10px;max-width:52ch;line-height:1.7}
+.empty-why{margin-top:18px;display:flex;gap:8px;flex-wrap:wrap}
+.empty-why button{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--accent-line);background:var(--accent-tint);color:var(--accent);border-radius:100px;padding:6px 12px;font-size:13px}
+.empty-why button:hover{background:#E6F0EC}
+.empty-near{margin-top:26px;padding-top:20px;border-top:1px solid var(--hair-in)}
+.empty-near h4{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--caption);font-weight:400;margin-bottom:14px}
+.near-list{display:flex;flex-direction:column}
+.near-list a{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid var(--hair-in);font-size:14px}
+.near-list a:last-child{border-bottom:none}
+.near-list a:hover{color:var(--accent)}
+.near-list .n-why{color:var(--caption);font-size:12.5px}
+
+/* ---------- map ---------- */
+.map-col{position:sticky;top:calc(var(--header-h) + 16px)}
+.map{position:relative;height:calc(100vh - var(--header-h) - 40px);border:1px solid var(--hair);border-radius:4px;overflow:hidden;background:#E6F0EC}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;transform:translate(-50%,-50%);background:var(--bg-alt);border:1px solid #C4C1B8;border-radius:100px;padding:4px 9px;font-size:12px;font-weight:500;color:var(--text);white-space:nowrap;box-shadow:0 1px 3px rgba(43,41,37,.14);cursor:pointer;transition:background .12s,color .12s,border-color .12s}
+.pin:hover,.pin.on{background:var(--accent);border-color:var(--accent);color:#fff;z-index:5}
+.pin.seen{background:#EDEBE4;color:var(--text-2)}
+.cluster{position:absolute;transform:translate(-50%,-50%);width:40px;height:40px;border-radius:50%;background:var(--bg-alt);border:1px solid #C4C1B8;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:500;box-shadow:0 1px 3px rgba(43,41,37,.14);cursor:pointer}
+.cluster:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.map-attr{position:absolute;left:0;right:0;bottom:0;background:rgba(250,249,246,.93);border-top:1px solid var(--hair);padding:5px 10px;font-size:10px;color:var(--caption)}
+.map-tools{position:absolute;top:12px;left:12px;display:flex;gap:7px}
+.map-tools button{background:var(--bg-alt);border:1px solid var(--hair);border-radius:3px;padding:7px 12px;font-size:12px;color:var(--text-2);box-shadow:0 1px 3px rgba(43,41,37,.10);display:inline-flex;align-items:center;gap:6px}
+.map-tools button:hover{color:var(--accent);border-color:var(--accent-line);background:var(--accent-tint)}
+.map-tools button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.map-tools svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.5}
+.map-close{display:none}
+
+/* ---------- load more ---------- */
+.load{display:flex;justify-content:center;padding:26px 0 4px}
+.load button{border:1px solid var(--hair);background:var(--bg-alt);border-radius:3px;padding:12px 34px;font-size:14px;color:var(--text)}
+.load button:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-tint)}
+.load-note{text-align:center;font-size:12px;color:var(--caption);margin-top:9px}
+.fx-note{text-align:center;font-size:11.5px;color:var(--caption);margin-top:6px}
+
+/* ---------- mobile map toggle ---------- */
+.map-fab{
+  display:none;position:fixed;z-index:50;left:50%;bottom:22px;transform:translateX(-50%);
+  background:var(--dark);color:#fff;border-radius:100px;padding:12px 22px;font-size:14px;
+  box-shadow:0 6px 20px rgba(38,36,31,.28);align-items:center;gap:8px;
+}
+.map-fab svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.5}
+
+/* ---------- modal ---------- */
+.ovl{position:fixed;inset:0;z-index:80;background:rgba(38,36,31,.5);display:none;align-items:center;justify-content:center;padding:24px}
+.ovl.on{display:flex}
+.modal{background:var(--bg-alt);border-radius:4px;width:100%;max-width:430px;padding:28px}
+.modal h2{font-size:20px;font-weight:500;letter-spacing:-.01em}
+.modal p{font-size:13.5px;color:var(--text-2);margin-top:10px;line-height:1.7}
+.modal-crit{margin:18px 0;padding:14px;background:var(--bg);border-radius:3px;font-size:13px;color:var(--text-2);line-height:1.8}
+.modal-crit b{font-weight:400;color:var(--text)}
+.modal .inp{width:100%;border:1px solid var(--hair);border-radius:3px;background:var(--bg);padding:11px 12px;font:inherit;font-size:14px;color:var(--text);margin-bottom:10px}
+.modal .inp:focus{outline:none;border-color:var(--accent);background:var(--bg-alt)}
+.modal .btn-primary{width:100%}
+.modal-note{font-size:11px;color:var(--caption);margin-top:12px;line-height:1.55}
+.modal-x{float:right;color:var(--caption);font-size:20px;line-height:1;margin:-4px -4px 0 0}
+.modal-x:hover{color:var(--text)}
+
+/* ---------- sections ---------- */
+section{padding:56px 0}
+.section-white{background:var(--bg-alt);border-top:1px solid var(--hair)}
+.section-pale{background:var(--accent-tint);border-top:1px solid #E6F0EC}
+.section-pale .h2{color:var(--accent)}
+.h2{font-size:24px;font-weight:500;letter-spacing:-.018em}
+.lead{color:var(--text-2);font-size:14px;margin-top:10px;max-width:520px}
+.links-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 34px;margin-top:22px}
+.links-grid a{
+  display:flex;align-items:baseline;justify-content:space-between;gap:12px;
+  padding:12px 0;border-bottom:1px solid #E6F0EC;font-size:14px;
+  transition:color .15s,border-color .15s;
+}
+.links-grid a:hover{color:var(--accent);border-color:var(--accent)}
+.links-grid a:after{
+  content:"→";color:#8FB3A5;font-size:13px;margin-left:auto;padding-left:10px;
+  transition:transform .15s,color .15s;display:inline-block;
+}
+.links-grid a:hover:after{color:var(--accent);transform:translateX(3px)}
+.links-grid .from{color:#8FB3A5;font-size:13px;margin-left:auto}
+
+
+.disclaimer{padding:22px 0 34px;font-size:11.5px;color:var(--caption);line-height:1.7;max-width:104ch}
+
+/* ---------- тёмная полоса: CTA + футер ---------- */
+.dark-strip{background:var(--dark);color:#EDEBE4}
+.cta{padding:64px 0 56px}
+.cta-in{display:grid;grid-template-columns:.75fr 1.25fr 1fr;gap:40px;align-items:stretch}
+.mgr-photo{
+  background:#3A3833;border:1px solid #3A3833;border-radius:4px;
+  min-height:100%;aspect-ratio:3/4;
+  display:flex;align-items:center;justify-content:center;
+  font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#6B6864;text-align:center;
+}
+.eyebrow{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-dark)}
+.cta h2{font-size:28px;font-weight:500;letter-spacing:-.02em;line-height:1.15;margin-top:14px}
+.cta-text{color:#918E86;font-size:14px;line-height:1.75;margin-top:14px;max-width:440px}
+.cta-col{display:flex;flex-direction:column}
+.cta-rule{border:none;border-top:1px solid #3A3833;margin:auto 0 14px;max-width:440px}
+.mgr-name{font-size:15px}
+.mgr-role{font-size:12.5px;color:#918E86;margin-top:3px}
+.cta-form{
+  background:rgba(255,255,255,.05);border:1px solid #3A3833;border-radius:4px;
+  padding:22px;display:flex;flex-direction:column;gap:10px;align-self:start;
+}
+.cta-pair{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.select-dark{position:relative;background:rgba(255,255,255,.04);border:1px solid #3A3833;border-radius:3px}
+.select-dark:focus-within{border-color:var(--accent-dark)}
+.select-dark select{appearance:none;width:100%;border:none;background:none;padding:12px 26px 12px 12px;font:inherit;font-size:13.5px;color:#EDEBE4;cursor:pointer}
+.select-dark select:focus{outline:none}
+.select-dark option{background:#26241F;color:#EDEBE4}
+.select-dark:after{content:"";position:absolute;right:11px;top:50%;width:5px;height:5px;border-right:1px solid #7D7A72;border-bottom:1px solid #7D7A72;transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.inp-dark{
+  width:100%;background:rgba(255,255,255,.04);border:1px solid #3A3833;border-radius:3px;
+  padding:12px;font:inherit;font-size:14px;color:#EDEBE4;
+}
+.inp-dark::placeholder{color:#7D7A72}
+.btn-dark-accent{
+  background:var(--accent-dark);color:#26241F;border-radius:3px;
+  padding:12px;font-size:14px;width:100%;transition:background .15s;
+}
+.btn-dark-accent:hover{background:#8FB3A5}
+.consent{font-size:11px;color:#918E86;line-height:1.5}
+.consent a{border-bottom:1px solid #5F5C57}
+
+footer{padding:64px 0 30px}
+.f-cols{display:grid;grid-template-columns:1.35fr 1fr 1fr 1.2fr;gap:44px}
+.f-h{
+  font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  color:rgba(255,255,255,.4);font-weight:500;
+  padding-bottom:14px;border-bottom:1px solid rgba(255,255,255,.14);margin-bottom:16px;
+}
+.f-cols li{list-style:none;font-size:14px;color:rgba(255,255,255,.72);padding:5px 0}
+.f-cols a{transition:color .16s}
+.f-cols a:hover{color:var(--accent-dark)}
+.f-logo{font-weight:500;font-size:16px;letter-spacing:.02em;margin-bottom:18px;color:#fff}
+.f-logo span{color:var(--accent-dark)}
+.f-meta{font-size:13px;color:rgba(255,255,255,.5);line-height:1.95}
+.f-meta .mono{font-variant-numeric:tabular-nums;letter-spacing:.04em}
+.f-when{
+  margin-top:14px;padding-top:14px;border-top:1px solid rgba(255,255,255,.14);
+  font-size:13px;color:rgba(255,255,255,.5);line-height:1.85;
+}
+.f-when b{font-weight:400;color:rgba(255,255,255,.78)}
+.f-bot{
+  margin-top:48px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;gap:32px;
+  font-size:12px;color:rgba(255,255,255,.42);flex-wrap:wrap;
+}
+.f-bot a{border-bottom:1px solid rgba(255,255,255,.16);padding-bottom:1px}
+.f-bot a:hover{color:rgba(255,255,255,.75)}
+
+
+/* ---------- responsive ---------- */
+@media(max-width:1100px){
+  .filter-row{grid-template-columns:repeat(2,1fr)}
+  .catalog{grid-template-columns:1fr}
+  .map-col{display:none}
+  .cards{grid-template-columns:1fr 1fr}
+  .map-fab{display:inline-flex}
+  body.map-open .map-col{
+    display:block;position:fixed;inset:0;z-index:70;top:0;
+  }
+  body.map-open .map{height:100vh;border:none;border-radius:0}
+  body.map-open .map-fab{display:none}
+  .more-filters.open{grid-template-columns:repeat(2,1fr)}
+  .cta-in{grid-template-columns:1fr 1fr;gap:28px}
+  .mgr-photo{display:none}
+  .links-grid{grid-template-columns:1fr 1fr}
+  .f-cols{grid-template-columns:1fr 1fr;gap:32px}
+  .nav{display:none}
+}
+@media(max-width:720px){
+  .wrap{padding:0 18px}
+  h1{font-size:25px}
+  .cards{grid-template-columns:1fr}
+  .filter-row{grid-template-columns:1fr}
+  .more-filters.open{grid-template-columns:1fr}
+  .toolbar{align-items:flex-start;flex-direction:column;gap:14px}
+  .tool-right{width:100%;justify-content:space-between}
+  .cta-in{grid-template-columns:1fr}
+  .links-grid{grid-template-columns:1fr}
+  .f-cols{grid-template-columns:1fr;gap:28px}
+  .empty{padding:26px 20px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto}}
+
+.lp-skip{position:absolute;left:-9999px;top:0;z-index:100;background:#0F5C43;color:#fff;
+  padding:10px 16px;font-family:var(--font-sans,'Manrope',system-ui,sans-serif);font-size:13px;
+  text-decoration:none;border-radius:0 0 8px 0}
+.lp-skip:focus{left:0;top:0}
+
+.lp-lang{display:inline-flex;align-items:center;gap:5px;font-size:inherit}
+.lp-lang__sep{opacity:.35}
+.lp-lang__off{opacity:.45;cursor:default}
+
+#cookiePrefs{font-family:inherit;font-size:inherit;color:inherit;background:none;
+  border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+#cookiePrefs:hover{opacity:.75}
+
+.f-disc{font-size:11.5px;line-height:1.7;opacity:.5;max-width:760px;margin:0 0 18px}
+</style>
+</head>
+<body>
+<a class="lp-skip" href="#main">Перейти к содержимому</a>
+
+
+<header class="header">
+  <div class="wrap header-in">
+    <a href="/ru/" class="logo"><b>LAVA</b> <span>PROPERTY.</span></a>
+    <nav class="nav">
+      <a href="/ru/thailand/phuket/">Пхукет<span class="caret">▾</span></a>
+      <a href="/ru/thailand/pattaya/">Паттайя<span class="caret">▾</span></a>
+      <a href="/ru/catalog/" class="on">Каталог</a>
+      <a href="/ru/thailand/developers/">Застройщики</a>
+      <a href="/ru/management/">Управление</a>
+      <a href="/ru/guide/">Гид</a>
+      <a href="/ru/contacts/">Контакты</a>
+    </nav>
+    <div class="header-util">
+      <a href="/ru/izbrannoe/" class="fav-link" id="favLink">
+        <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.4A4 4 0 0 1 12 8a4 4 0 0 1 7 2.6C19 15.4 12 20 12 20Z"/></svg>
+        Избранное <span class="fav-count" id="favCount">0</span>
+      </a>
+      <span class="lp-lang" role="group" aria-label="Язык"><span class="lp-lang__on" aria-current="true">RU</span><span class="lp-lang__sep" aria-hidden="true">/</span><span class="lp-lang__off" title="Английская версия готовится">EN</span></span>
+      <div class="cur">
+        <button class="on">$</button><button>₽</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap">
+  <nav class="crumbs" aria-label="Хлебные крошки">
+    <a href="/ru/">Главная</a><span class="sep">/</span><span>Каталог</span>
+  </nav>
+
+  <div class="page-head">
+    <h1>Каталог недвижимости в Таиланде</h1>
+    <p class="page-sub">Новостройки Пхукета и Паттайи от застройщиков. Цены по актуальным прайс-листам, без наценки агентства.</p>
+  </div>
+
+  <form class="filters" onsubmit="return false">
+    <div class="search-row">
+      <div class="search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="text" id="q" placeholder="Название жилого комплекса или застройщика" autocomplete="off" aria-label="Поиск по названию">
+        <div class="sugg" id="sugg"></div>
+      </div>
+    </div>
+
+    <div class="filter-row">
+      <div class="field">
+        <label for="f-city">Город</label>
+        <div class="select"><select id="f-city"><option>Все города</option><option>Пхукет</option><option>Паттайя</option></select></div>
+      </div>
+      <div class="field">
+        <label for="f-district">Район</label>
+        <div class="select"><select id="f-district"><option>Любой район</option><optgroup label="Пхукет"><option data-city="Пхукет">Банг Тао</option><option data-city="Пхукет">Патонг</option><option data-city="Пхукет">Камала</option><option data-city="Пхукет">Сурин</option><option data-city="Пхукет">Карон</option><option data-city="Пхукет">Ката</option><option data-city="Пхукет">Равай</option><option data-city="Пхукет">Найянг</option><option data-city="Пхукет">Май Кхао</option><option data-city="Пхукет">Лаян</option><option data-city="Пхукет">Другие районы</option></optgroup><optgroup label="Паттайя"><option data-city="Паттайя">Джомтьен</option><option data-city="Паттайя">Пратамнак</option><option data-city="Паттайя">Вонгамат</option><option data-city="Паттайя">Наклуа</option><option data-city="Паттайя">Центральная Паттайя</option><option data-city="Паттайя">Северная Паттайя</option><option data-city="Паттайя">На Джомтьен</option><option data-city="Паттайя">Банг Сарай</option><option data-city="Паттайя">Восточная Паттайя</option><option data-city="Паттайя">Другие районы</option></optgroup></select></div>
+      </div>
+      <div class="field">
+        <label for="f-type">Тип</label>
+        <div class="select"><select id="f-type"><option>Любой тип</option><option>Апартаменты</option><option>Кондо</option><option>Вилла</option><option>Таунхаус</option></select></div>
+      </div>
+      <div class="field">
+        <label for="f-rooms">Спальни</label>
+        <div class="select"><select id="f-rooms"><option>Любые</option><option>Студия</option><option>1</option><option>2</option><option>3</option><option>4+</option></select></div>
+      </div>
+      <button class="btn btn-ghost" id="toggleMore" aria-expanded="false">Ещё фильтры</button>
+      <button class="btn btn-primary" id="apply">Показать</button>
+    </div>
+
+    <div class="more-filters" id="moreFilters">
+      <div class="field">
+        <label>Цена, $</label>
+        <div class="range"><input type="text" value="60 000" aria-label="Цена от"><span>—</span><input type="text" value="1 400 000" aria-label="Цена до"></div>
+      </div>
+      <div class="field">
+        <label>Площадь юнита, м²</label>
+        <div class="range"><input type="text" value="28" aria-label="Площадь от"><span>—</span><input type="text" value="600" aria-label="Площадь до"></div>
+        <div class="hint">Без площади участка</div>
+      </div>
+      <div class="field">
+        <label for="f-hand">Срок сдачи</label>
+        <div class="select"><select id="f-hand"><option>Любой</option><option>Сдан</option><option>2026</option><option>2027</option><option>2028 и позже</option></select></div>
+      </div>
+      <div class="field">
+        <label for="f-down">Первый взнос</label>
+        <div class="select"><select id="f-down"><option>Любой</option><option>до 20%</option><option>до 25%</option><option>до 30%</option></select></div>
+      </div>
+      <div class="field">
+        <label for="f-stage">Стадия строительства</label>
+        <div class="select"><select id="f-stage"><option>Любая</option><option>Котлован</option><option>Строится</option><option>Сдан</option></select></div>
+      </div>
+      <div class="field">
+        <label for="f-dev">Застройщик</label>
+        <div class="select"><select id="f-dev"><option>Любой</option><option>Botanica</option><option>Sansiri</option><option>Origin</option></select></div>
+      </div>
+      <div class="field">
+        <label for="f-sea">До моря</label>
+        <div class="select"><select id="f-sea"><option>Не важно</option><option>до 500 м</option><option>до 1 км</option><option>до 3 км</option></select></div>
+      </div>
+    </div>
+  </form>
+
+  <div class="toolbar">
+    <div class="chips" id="chips"></div>
+    <div class="tool-right">
+      <button class="save-search" id="saveSearch">
+        <svg viewBox="0 0 24 24"><path d="M6 4h12v16l-6-4-6 4V4Z"/></svg>
+        Сохранить поиск
+      </button>
+      <div class="sort">
+        <label for="sort">Сортировка</label>
+        <div class="select"><select id="sort">
+          <option value="cheap">Сначала дешевле</option>
+          <option value="exp">Сначала дороже</option>
+          <option value="sqm">Цена за м²</option>
+          <option value="hand">Срок сдачи</option>
+          <option value="new">Сначала новые</option>
+        </select></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="catalog">
+    <div class="cards" id="cards"></div>
+
+    <div class="map-col">
+      <div class="map" id="map">
+        <svg viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="400" height="700" fill="#E6F0EC"/>
+          <path d="M150 20 L250 40 L290 120 L300 240 L280 360 L300 470 L260 600 L190 670 L130 600 L100 470 L110 330 L95 200 L120 90 Z" fill="none" stroke="#C8D8D0" stroke-width="9" opacity=".55"/>
+          <path d="M150 20 L250 40 L290 120 L300 240 L280 360 L300 470 L260 600 L190 670 L130 600 L100 470 L110 330 L95 200 L120 90 Z" fill="#EDEBE4"/>
+          <path d="M120 60 L140 200 L130 380 L160 560 L200 660" stroke="#FFFFFF" stroke-width="5" fill="none"/>
+          <path d="M140 200 L280 250" stroke="#FFFFFF" stroke-width="4" fill="none"/>
+          <path d="M130 380 L270 420" stroke="#FFFFFF" stroke-width="4" fill="none"/>
+          <path d="M160 560 L255 590" stroke="#FFFFFF" stroke-width="4" fill="none"/>
+          <circle cx="332" cy="300" r="24" fill="#EDEBE4"/>
+        </svg>
+        <div class="map-tools">
+          <button id="drawBtn"><svg viewBox="0 0 24 24"><path d="M4 16 9 7l5 6 3-3 3 6H4Z"/></svg>Выделить область</button>
+          <button id="mapClose" class="map-close">Списком</button>
+        </div>
+        <div id="pins"></div>
+        <div class="map-attr">Данные карты · Расположение объектов приблизительное</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="load" id="loadWrap"><button id="loadMore">Показать ещё</button></div>
+  <p class="load-note" id="loadNote"></p>
+  <p class="fx-note" id="fxNote"></p>
+</div>
+
+<button class="map-fab" id="mapFab">
+  <svg viewBox="0 0 24 24"><path d="m9 4 6 2 6-2v14l-6 2-6-2-6 2V6l6-2Zm0 0v14m6-12v14"/></svg>
+  На карте
+</button>
+
+<div class="ovl" id="ovl">
+  <div class="modal">
+    <button class="modal-x" id="modalX" aria-label="Закрыть">×</button>
+    <h2>Сохранить поиск</h2>
+    <p>Пришлём сообщение, когда появится объект под эти критерии. Проверяем при каждом пополнении каталога.</p>
+    <div class="modal-crit" id="modalCrit"></div>
+    <input class="inp" placeholder="Telegram или почта" aria-label="Telegram или почта" autocomplete="tel" required>
+    <button class="btn btn-primary">Сохранить</button>
+    <p class="modal-note">Регистрация не нужна. Отписаться можно из любого сообщения. Контакт используем только для этих уведомлений.</p>
+  </div>
+</div>
+
+<!-- перелинковка -->
+<section class="section-pale">
+  <div class="wrap">
+    <h2 class="h2">Готовые подборки</h2>
+    <div class="links-grid">
+      <a href="#">Виллы на Пхукете <span class="from">от $310 000</span></a>
+      <a href="#">Апартаменты в Банг Тао <span class="from">от $148 000</span></a>
+      <a href="#">Кондо в Джомтьене <span class="from">от $62 000</span></a>
+      <a href="#">Объекты с первым взносом 20% <span class="from">44 схемы оплаты</span></a>
+      <a href="#">До 500 м от моря <span class="from">от $121 000</span></a>
+      <a href="#">Сдача в 2026 году <span class="from">от $96 000</span></a>
+      <a href="#">Первая линия <span class="from">от $164 000</span></a>
+      <a href="#">Виллы в Лаяне <span class="from">от $540 000</span></a>
+      <a href="#">Кондо в Вонгамате <span class="from">от $88 000</span></a>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <p class="disclaimer">Цены указаны застройщиками и пересчитаны в доллары по курсу на 21.08.2026 — итоговая сумма договора фиксируется в батах. Наличие юнитов и остаток иностранной квоты уточняются при запросе. Расположение объектов на карте и расстояния до инфраструктуры приблизительны.</p>
+</div>
+
+<div class="dark-strip">
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="wrap cta-in">
+      <div class="mgr-photo">фото менеджера<br>вертикальный кадр</div>
+      <div class="cta-col">
+        <div class="eyebrow">Подбор</div>
+        <h2>Не нашли подходящий вариант</h2>
+        <p class="cta-text">Часть объектов не выкладывается в открытый каталог. Опишите задачу — пришлём подборку с расчётом по каждому варианту.</p>
+        <hr class="cta-rule">
+        <div class="mgr-name">Имя Фамилия</div>
+        <div class="mgr-role">менеджер Lava Property</div>
+      </div>
+      <form class="cta-form" onsubmit="return false">
+        <div class="cta-pair">
+          <div class="select-dark"><select aria-label="Город"><option>Пхукет</option><option>Паттайя</option><option>Пока не решил</option></select></div>
+          <div class="select-dark"><select aria-label="Тип"><option>Вилла</option><option>Апартаменты</option><option>Кондо</option><option>Пока не решил</option></select></div>
+        </div>
+        <input class="inp-dark" placeholder="Бюджет, $" aria-label="Бюджет в долларах">
+        <input class="inp-dark" placeholder="Телефон или Telegram" aria-label="Телефон или Telegram" autocomplete="tel">
+        <button class="btn-dark-accent">Отправить</button>
+        <p class="consent">Город и тип подставлены из фильтров. Отправляя форму, вы соглашаетесь с <a href="/ru/privacy/">политикой конфиденциальности</a>.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- футер -->
+  <footer>
+    <div class="wrap">
+      <div class="f-cols">
+        <div>
+          <div class="f-logo">LAVA <span>PROPERTY.</span></div>
+          <div class="f-meta">
+            LAVA PROPERTY CO., LTD.<br>
+            рег. № <span class="mono">0835568020879</span><br>
+            Пхукет, Таиланд
+          </div>
+          <div class="f-meta" style="margin-top:14px">RU · $</div>
+        </div>
+
+        <div>
+          <div class="f-h">Разделы</div>
+          <ul><li><a href="/ru/thailand/phuket/">Пхукет</a></li><li><a href="/ru/thailand/pattaya/">Паттайя</a></li><li><a href="/ru/catalog/">Каталог</a></li><li><a href="/ru/management/">Управление</a></li><li><a href="/ru/guide/">Гид</a></li></ul>
+        </div>
+
+        <div>
+          <div class="f-h">Недвижимость</div>
+          <ul><li><a href="/ru/thailand/phuket/apartments/">Апартаменты</a></li><li><a href="/ru/thailand/phuket/villas/">Виллы</a></li><li><a href="/ru/thailand/developers/">Застройщики</a></li><li><a href="/ru/#calculator">Калькулятор</a></li><li><a href="/ru/contacts/">Контакты</a></li></ul>
+        </div>
+
+        <div>
+          <div class="f-h">Связь</div>
+          <ul>
+            <li><a href="https://t.me/LavaProperty">Telegram</a></li>
+            <li><a href="https://wa.me/66618133387">WhatsApp</a></li>
+            <li><a href="https://max.ru/">MAX</a></li>
+            <li><a href="mailto:contact@lavaproperty.com">contact@lavaproperty.com</a></li>
+          </ul>
+          <div class="f-when">
+            Ежедневно <b>9:00–20:00</b> (GMT+7)<br>
+            Отвечаем <b>в течение часа</b> в рабочее время
+          </div>
+        </div>
+      </div>
+
+      <p class="f-disc">Информация на сайте не является публичной офертой. Указаны стартовые цены застройщиков; они меняются по мере строительства.</p>
+      <div class="f-bot">
+        <span>© Lava Property Co., Ltd.</span>
+        <span><a href="/ru/privacy/">Политика конфиденциальности</a> · <a href="/ru/consent/">Согласие на обработку данных</a>
+        <a href="/ru/cookies/">Политика cookie</a>
+        <button type="button" id="cookiePrefs">Настройки cookie</button>
+        <a href="/ru/sitemap/">Карта сайта</a></span>
+      </div>
+    </div>
+  </footer>
+
+</div>
+</main>
+
+
+<script>
+document.getElementById('toggleMore').addEventListener('click', function(){
+  var box = document.getElementById('moreFilters');
+  var open = box.classList.toggle('open');
+  this.setAttribute('aria-expanded', open);
+  this.textContent = open ? 'Свернуть фильтры' : 'Ещё фильтры';
+});
+
+function link(id, on){
+  var card = document.querySelector('[data-pin="'+id+'"]');
+  var pin  = document.querySelector('[data-card="'+id+'"]');
+  if(pin) pin.classList.toggle('on', on);
+  if(card) card.style.borderColor = on ? '#0F5C43' : '';
+}
+document.querySelectorAll('[data-pin]').forEach(function(card){
+  var id = card.dataset.pin;
+  card.addEventListener('mouseenter', function(){ link(id, true); });
+  card.addEventListener('mouseleave', function(){ link(id, false); });
+});
+document.querySelectorAll('[data-card]').forEach(function(pin){
+  var id = pin.dataset.card;
+  pin.addEventListener('mouseenter', function(){ link(id, true); });
+  pin.addEventListener('mouseleave', function(){ link(id, false); });
+  pin.addEventListener('click', function(){
+    document.querySelector('[data-pin="'+id+'"]').scrollIntoView({block:'center'});
+  });
+});
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"RealEstateAgent",
+  "name":"Lava Property",
+  "legalName":"LAVA PROPERTY CO., LTD.",
+  "taxID":"0835568020879",
+  "url":"https://lavaproperty.com/ru/",
+  "email":"contact@lavaproperty.com",
+  "telephone":"+66618133387",
+  "areaServed":[{"@type":"Place","name":"Phuket"},{"@type":"Place","name":"Pattaya"}],
+  "contactPoint":[{"@type":"ContactPoint","contactType":"sales","availableLanguage":["ru","en"],"telephone":"+66618133387","email":"contact@lavaproperty.com"}]
+}
+</script>
+
+<script>
+/* демо-данные: в бою приходят из базы */
+var DATA=[
+ {id:1,name:"Botanica Four Seasons",dev:"Botanica",city:"Пхукет",dist:"Тха Ланг",type:"Вилла",
+  status:"Новинка",down:"25%",
+  price:636000,sqm:1162,
+  hand:"IV кв. 2027",beds:"3–4",area:"547–1 276 м²",sea:"2,1 км",
+  new:1,handSort:2027.4,pin:{x:41,y:29},label:"от $636 000"},
+ {id:2,name:"The Victory Villas",dev:"Botanica",city:"Пхукет",dist:"Лаян",type:"Вилла",
+  status:"Новинка",down:"30%",
+  price:1374112,sqm:2946,
+  hand:"II кв. 2027",beds:"3–4",area:"388–600 м²",sea:"900 м",
+  new:1,handSort:2027.2,pin:{x:30,y:38},label:"от $1,37 млн"},
+ {id:3,name:"Garden of Eden",dev:"Origin",city:"Пхукет",dist:"Банг Тао",type:"Апартаменты",
+  status:"",down:"20%",
+  price:148000,sqm:4108,
+  units:[["Студия","от $148 000"],["1 спальня","от $211 000"]],
+  hand:"I кв. 2028",beds:"Студия–2",area:"36–74 м²",sea:"450 м",
+  new:0,handSort:2028.1,pin:{x:44,y:47},label:"от $148 000"},
+ {id:4,name:"Kamala Bay Residence",dev:"Sansiri",city:"Пхукет",dist:"Камала",type:"Кондо",
+  status:"Off-plan",down:"20%",
+  price:196500,sqm:4465,
+  units:[["Студия","от $196 500"],["2 спальни","от $348 000"]],
+  hand:"III кв. 2028",beds:"Студия–2",area:"44–92 м²",sea:"300 м",
+  new:1,handSort:2028.3,pin:{x:33,y:58},label:"от $196 500"},
+ {id:5,name:"Naiyang Beachfront",dev:"Origin",city:"Пхукет",dist:"Най Янг",type:"Кондо",
+  status:"",down:"25%",
+  price:121400,sqm:3980,
+  units:[["Студия","от $121 400"],["1 спальня","от $174 000"]],
+  hand:"Сдан",beds:"Студия–1",area:"30–58 м²",sea:"300 м",
+  new:0,handSort:2025.0,pin:{x:38,y:14},label:"от $121 400"},
+ {id:6,name:"Rawai Hillside",dev:"Sansiri",city:"Пхукет",dist:"Равай",type:"Вилла",
+  status:"",down:"30%",
+  price:412000,sqm:1480,
+  hand:"IV кв. 2026",beds:"3",area:"278–340 м²",sea:"1,4 км",
+  new:0,handSort:2026.4,pin:{x:36,y:78},label:"от $412 000"}
+];
+
+var FAV_KEY="lava_fav", memFav=null;
+function favRead(){ try{ return JSON.parse(localStorage.getItem(FAV_KEY)||"[]") }catch(e){ return memFav||[] } }
+function favWrite(a){ memFav=a; try{ localStorage.setItem(FAV_KEY,JSON.stringify(a)) }catch(e){} }
+function favMap(){ var m={}; favRead().forEach(function(id){ m[id]=true }); return m }
+function favPaint(){ var n=favRead().length, el=$("#favCount");
+  if(el){ el.textContent=n; el.classList.toggle("on",n>0) } }
+
+var state={shown:4,fav:favMap(),sort:"cheap",
+  chips:[{k:"city",t:"Пхукет"},{k:"type",t:"Вилла"},{k:"price",t:"от $500 000"}]};
+
+var $=function(s){return document.querySelector(s)};
+
+/* курс приходит из API вместе с датой; здесь демо-значения */
+var FX={rub:81.4,date:"21.08.2026",ok:true,ageDays:0};
+var money=function(n){return "$"+n.toLocaleString("ru-RU").replace(/,/g," ")};
+var rub=function(usd){
+  if(!FX.ok||FX.ageDays>3) return "฿"+Math.round(usd*32.6).toLocaleString("ru-RU").replace(/,/g," ");
+  return "≈ "+Math.round(usd*FX.rub).toLocaleString("ru-RU").replace(/,/g," ")+" ₽";
+};
+
+function cardHTML(o){
+  var units=o.units?'<div class="units">'+o.units.map(function(u){
+    return '<span>'+u[0]+' — <b>'+u[1]+'</b></span>'}).join('')+'</div>':'';
+  var msg='<div class="msgs">'+
+    '<a class="msg" href="#" aria-label="Написать в WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1a12 12 0 0 1-5.6-4.6c-.4-.6-1-1.5-1-2.9 0-1.3.7-2 1-2.3.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2 0 .4-.1.5l-.4.5c-.1.2-.3.3-.1.6.5.9 1 1.4 1.7 2 .6.4 1 .6 1.3.8.3.1.4 0 .6-.1l.7-.8c.2-.2.3-.2.6-.1l1.8.9c.2.1.4.2.4.3 0 .2 0 .8-.2 1.4Z"/></svg></a>'+
+    '<a class="msg" href="#" aria-label="Написать в Telegram"><svg viewBox="0 0 24 24"><path d="M21.7 4.3 2.9 11.5c-.9.3-.9 1.5 0 1.8l4.7 1.5 1.8 5.4c.2.7 1.1.9 1.6.3l2.5-2.6 4.7 3.5c.6.4 1.4.1 1.6-.6l3.2-15c.2-.8-.6-1.5-1.3-1.2ZM9.6 14.4l-.4 3.4-1.1-3.5 9.1-5.6-7.6 5.7Z"/></svg></a></div>';
+  var params='<div class="params">'+
+    '<div><span>Сдача</span><b>'+o.hand+'</b></div>'+
+    '<div><span>Спальни</span><b>'+o.beds+'</b></div>'+
+    '<div><span>Площадь</span><b>'+o.area+'</b></div>'+
+    '<div><span>До моря</span><b>'+o.sea+'</b></div></div>';
+  return '<article class="card" data-pin="'+o.id+'">'+
+    '<div class="card-media"><div class="ph">фото объекта</div>'+
+    '<span class="badge-down">Первый взнос '+o.down+'</span>'+
+    (o.status?'<span class="badge-status">'+o.status+'</span>':'')+
+    '<button class="fav'+(state.fav[o.id]?' on':'')+'" data-fav="'+o.id+'" aria-label="В избранное">'+
+    '<svg viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.4A4 4 0 0 1 12 8a4 4 0 0 1 7 2.6C19 15.4 12 20 12 20Z"/></svg></button></div>'+
+    '<div class="card-body">'+
+      '<div class="card-loc">'+o.dist+', '+o.city+' · '+o.type+'</div>'+
+      '<h3 class="card-title">'+o.name+'</h3>'+
+      '<div class="price-row"><span class="price">от '+money(o.price)+'</span></div>'+
+      '<div class="price-sub">'+rub(o.price)+' · от '+money(o.sqm)+' за м²</div>'+
+      units+params+
+      '<div class="card-foot"><a class="dev" href="#">'+o.dev+'</a>'+msg+'</div>'+
+    '</div></article>';
+}
+
+function skeleton(n){
+  var s='';
+  for(var i=0;i<n;i++)s+='<div class="sk"><div class="sk-img"></div><div class="sk-body">'+
+    '<div class="sk-line w40"></div><div class="sk-line w70"></div><div class="sk-line w55"></div>'+
+    '<div class="sk-line w90"></div><div class="sk-line w40"></div></div></div>';
+  return s;
+}
+
+var EMPTY='<div class="empty"><h3>Под эти условия сейчас ничего нет</h3>'+
+  '<p>Каталог пополняется прайс-листами застройщиков. Пустая выдача чаще означает, что критерии пересекаются редко, а не что таких объектов не бывает.</p>'+
+  '<div class="empty-why"><span style="font-size:13px;color:var(--caption);align-self:center">Обнулил выдачу:</span>'+
+  '<button data-drop="type">× Вилла</button><button data-drop="hand">× Сдача 2026</button></div>'+
+  '<div class="empty-near"><h4>Ближайшее по критериям</h4><div class="near-list">'+
+  '<a href="#">Rawai Hillside <span class="n-why">сдача на квартал позже</span></a>'+
+  '<a href="#">Botanica Four Seasons <span class="n-why">бюджет выше на 12%</span></a>'+
+  '<a href="#">The Victory Villas <span class="n-why">соседний район</span></a>'+
+  '</div></div></div>';
+
+function sorted(){
+  var a=DATA.slice();
+  var s=state.sort;
+  a.sort(function(x,y){
+    if(s==="cheap")return x.price-y.price;
+    if(s==="exp")return y.price-x.price;
+    if(s==="sqm")return x.sqm-y.sqm;
+    if(s==="hand")return x.handSort-y.handSort;
+    return y.new-x.new;
+  });
+  return a;
+}
+
+function renderPins(list){
+  $("#pins").innerHTML=list.map(function(o){
+    return '<button class="pin" data-card="'+o.id+'" style="left:'+o.pin.x+'%;top:'+o.pin.y+'%">'+o.label+'</button>';
+  }).join('')+
+  '<span class="cluster" style="left:29%;top:20%">12</span>'+
+  '<span class="cluster" style="left:47%;top:68%">7</span>';
+}
+
+function render(withSkeleton){
+  var box=$("#cards");
+  if(state.empty){box.innerHTML=EMPTY;$("#loadWrap").style.display="none";$("#loadNote").textContent="";return}
+  $("#loadWrap").style.display="";
+  var list=sorted();
+  var vis=list.slice(0,state.shown);
+  if(withSkeleton){
+    box.innerHTML=skeleton(Math.min(4,vis.length));
+    setTimeout(function(){paint(vis,list)},550);
+  }else paint(vis,list);
+}
+function paint(vis,list){
+  $("#cards").innerHTML=vis.map(cardHTML).join('');
+  renderPins(vis);
+  $("#loadNote").textContent=vis.length>=list.length?"Показаны все объекты по этим фильтрам":"";
+  $("#loadMore").style.display=vis.length>=list.length?"none":"";
+  bind();
+}
+
+function bind(){
+  document.querySelectorAll("[data-fav]").forEach(function(b){
+    b.addEventListener("click",function(){
+      var id=b.dataset.fav, a=favRead(), i=a.indexOf(id);
+      if(i<0) a.push(id); else a.splice(i,1);
+      favWrite(a); state.fav=favMap();
+      b.classList.toggle("on",!!state.fav[id]);
+      favPaint();
+    });
+  });
+  document.querySelectorAll("[data-pin]").forEach(function(c){
+    var id=c.dataset.pin;
+    c.addEventListener("mouseenter",function(){link(id,true)});
+    c.addEventListener("mouseleave",function(){link(id,false)});
+  });
+  document.querySelectorAll("[data-card]").forEach(function(p){
+    var id=p.dataset.card;
+    p.addEventListener("mouseenter",function(){link(id,true)});
+    p.addEventListener("mouseleave",function(){link(id,false)});
+    p.addEventListener("click",function(){
+      p.classList.add("seen");
+      var c=document.querySelector('[data-pin="'+id+'"]');
+      if(c)c.scrollIntoView({block:"center"});
+    });
+  });
+  document.querySelectorAll("[data-drop]").forEach(function(b){
+    b.addEventListener("click",function(){state.empty=false;render(true)});
+  });
+}
+function link(id,on){
+  var c=document.querySelector('[data-pin="'+id+'"]'),p=document.querySelector('[data-card="'+id+'"]');
+  if(p)p.classList.toggle("on",on);
+  if(c)c.style.borderColor=on?"var(--accent)":"";
+}
+
+/* чипы активных фильтров */
+function renderChips(){
+  var h=state.chips.map(function(c,i){
+    return '<span class="chip">'+c.t+' <button data-chip="'+i+'" aria-label="Убрать фильтр">×</button></span>'}).join('');
+  if(state.chips.length)h+='<button class="chip-reset" id="resetAll">Сбросить всё</button>';
+  $("#chips").innerHTML=h;
+  document.querySelectorAll("[data-chip]").forEach(function(b){
+    b.addEventListener("click",function(){
+      state.chips.splice(+b.dataset.chip,1);renderChips();render(true);
+    });
+  });
+  if($("#resetAll"))$("#resetAll").addEventListener("click",function(){
+    state.chips=[];renderChips();state.empty=false;render(true);
+  });
+}
+
+/* поиск по названию */
+var q=$("#q"),sugg=$("#sugg");
+q.addEventListener("input",function(){
+  var v=q.value.trim().toLowerCase();
+  if(v.length<2){sugg.classList.remove("on");return}
+  var hits=DATA.filter(function(o){
+    return o.name.toLowerCase().indexOf(v)>-1||o.dev.toLowerCase().indexOf(v)>-1});
+  sugg.innerHTML=hits.length
+    ? hits.slice(0,6).map(function(o){
+        return '<button type="button">'+o.name+'<span class="s-loc">'+o.dist+', '+o.city+'</span></button>'}).join('')
+    : '<div class="s-empty">Такого комплекса в каталоге нет. Напишите менеджеру — проверим у застройщика.</div>';
+  sugg.classList.add("on");
+});
+document.addEventListener("click",function(e){
+  if(!sugg.contains(e.target)&&e.target!==q)sugg.classList.remove("on");
+});
+
+/* управление */
+$("#toggleMore").addEventListener("click",function(){
+  var box=$("#moreFilters"),open=box.classList.toggle("open");
+  this.setAttribute("aria-expanded",open);
+  this.textContent=open?"Свернуть фильтры":"Ещё фильтры";
+});
+$("#apply").addEventListener("click",function(){state.shown=4;render(true)});
+$("#sort").addEventListener("change",function(){state.sort=this.value;render(true)});
+$("#loadMore").addEventListener("click",function(){state.shown+=4;render(false)});
+$("#drawBtn").addEventListener("click",function(){this.classList.toggle("on")});
+
+/* сохранённый поиск */
+$("#saveSearch").addEventListener("click",function(){
+  $("#modalCrit").innerHTML=state.chips.length
+    ? state.chips.map(function(c){return '<b>'+c.t+'</b>'}).join(' · ')
+    : '<b>Все объекты каталога</b>';
+  $("#ovl").classList.add("on");
+});
+$("#modalX").addEventListener("click",function(){$("#ovl").classList.remove("on")});
+$("#ovl").addEventListener("click",function(e){if(e.target===this)this.classList.remove("on")});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")$("#ovl").classList.remove("on")});
+
+/* мобильная карта */
+$("#mapFab").addEventListener("click",function(){
+  document.body.classList.add("map-open");
+  $("#mapClose").style.display="inline-flex";
+});
+$("#mapClose").addEventListener("click",function(){
+  document.body.classList.remove("map-open");
+  this.style.display="none";
+});
+
+$("#fxNote").textContent = (FX.ok && FX.ageDays<=3)
+  ? "Цены пересчитаны по курсу на "+FX.date+". Сумма договора фиксируется в батах."
+  : "Курс временно недоступен, цены показаны в батах. Сумма договора фиксируется в батах.";
+
+renderChips();
+favPaint();
+render(false);
+
+// ═══ РАЙОНЫ ЗАВИСЯТ ОТ ГОРОДА ═══
+(function(){
+  var city = document.getElementById('f-city');
+  var dist = document.getElementById('f-district');
+  if(!city || !dist) return;
+  function sync(){
+    var c = city.value;
+    var groups = dist.querySelectorAll('optgroup');
+    var any = c === 'Все города';
+    groups.forEach(function(g){ g.hidden = !any && g.label !== c; });
+    dist.querySelectorAll('option[data-city]').forEach(function(o){
+      o.hidden = !any && o.dataset.city !== c;
+    });
+    var sel = dist.selectedOptions[0];
+    if(sel && sel.hidden) dist.selectedIndex = 0;
+  }
+  city.addEventListener('change', sync);
+  sync();
+})();
+</script>
+
+<script src="../assets/lava-i18n.js?v=20260915d"></script>
+</body>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Главная",
+   "item": "https://lavaproperty.com/ru/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Каталог",
+   "item": "https://lavaproperty.com/ru/catalog/"
+  }
+ ]
+}
+</script>
+</html>

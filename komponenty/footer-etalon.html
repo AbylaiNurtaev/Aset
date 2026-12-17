@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lava Property — эталонный футер</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════════════════════════
+   ТОКЕНЫ — канон после сведения. Ниже только те, что нужны футеру.
+   ═══════════════════════════════════════════════════════════════ */
+:root{
+  --text:#2B2925;
+  --dark:#26241F;
+  --accent:#0F5C43;
+  --accent-dark:#5FA98C;   /* акцент на тёмном фоне */
+  --bg:#FAF9F6;
+  --bg-alt:#FFFFFF;
+  --max:1240px;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:Manrope,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-weight:400;background:var(--bg);color:var(--text);
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 32px}
+@media (max-width:640px){.wrap{padding:0 20px}}
+
+/* ═══════════════════════════════════════════════════════════════
+   ФУТЕР — единственная версия. Класс .footer, обёртка <footer>.
+   ═══════════════════════════════════════════════════════════════ */
+.footer{
+  background:var(--dark);color:rgba(255,255,255,.72);
+  padding:64px 0 40px;font-size:14px;margin-top:0;
+}
+.f-grid{display:grid;grid-template-columns:1.25fr 1fr 1fr 1.15fr;gap:44px}
+
+.f-logo{
+  font-size:17px;font-weight:500;color:#fff;
+  letter-spacing:.02em;margin-bottom:16px;
+}
+.f-logo span{color:var(--accent-dark)}
+
+.f-reg{font-size:12.5px;line-height:1.85;color:rgba(255,255,255,.45)}
+.f-reg b{font-weight:400}
+.f-reg a{border-bottom:1px solid rgba(255,255,255,.22)}
+.f-reg a:hover{color:rgba(255,255,255,.75);border-bottom-color:rgba(255,255,255,.4)}
+
+.f-h{
+  font-size:11px;letter-spacing:.09em;text-transform:uppercase;
+  color:rgba(255,255,255,.38);margin-bottom:14px;
+}
+.f-col a{display:block;padding:5px 0;color:rgba(255,255,255,.72)}
+.f-col a:hover{color:#fff}
+
+.f-when{
+  margin-top:14px;padding-top:14px;
+  border-top:1px solid rgba(255,255,255,.14);
+  font-size:13px;color:rgba(255,255,255,.5);line-height:1.85;
+}
+.f-when b{font-weight:400;color:rgba(255,255,255,.78)}
+
+.f-disc{
+  margin-top:48px;padding-top:22px;
+  border-top:1px solid rgba(255,255,255,.14);
+  font-size:11.5px;line-height:1.8;color:rgba(255,255,255,.34);max-width:104ch;
+}
+
+.f-bot{
+  margin-top:26px;display:flex;justify-content:space-between;
+  gap:24px;flex-wrap:wrap;font-size:12px;color:rgba(255,255,255,.42);
+}
+.f-legal{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.f-legal span{color:rgba(255,255,255,.2)}
+.f-legal a:hover,.f-legal button:hover{color:rgba(255,255,255,.75)}
+.f-legal button{
+  font:inherit;color:inherit;background:none;border:0;padding:0;
+  cursor:pointer;text-align:left;
+}
+.f-legal a:focus-visible,.f-legal button:focus-visible,
+.f-col a:focus-visible,.f-reg a:focus-visible{
+  outline:2px solid var(--accent-dark);outline-offset:3px;border-radius:2px;
+}
+
+@media (max-width:1000px){.f-grid{grid-template-columns:1fr 1fr;gap:32px}}
+@media (max-width:640px){
+  .f-grid{grid-template-columns:1fr}
+  .footer{padding:48px 0 32px}
+  .f-bot{flex-direction:column;gap:14px}
+}
+
+/* ─── служебное, только для этой страницы-образца ─────────────── */
+.demo-note{
+  max-width:var(--max);margin:0 auto;padding:56px 32px 20px;
+  font-size:13px;line-height:1.75;color:#6B6864;
+}
+.demo-note h2{font-size:15px;font-weight:500;color:var(--text);margin-bottom:10px}
+.demo-note h2:not(:first-child){margin-top:34px}
+.demo-note code{
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;
+  background:#EDEBE4;padding:1px 5px;border-radius:3px;
+}
+.demo-note table{border-collapse:collapse;margin-top:12px;font-size:12.5px;width:100%}
+.demo-note th,.demo-note td{
+  text-align:left;padding:8px 12px 8px 0;
+  border-bottom:0.5px solid #E3E1DA;vertical-align:top;
+}
+.demo-note th{font-weight:500;color:var(--text)}
+.demo-sep{
+  max-width:var(--max);margin:44px auto 0;padding:0 32px;
+  font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:#918E86;
+}
+</style>
+</head>
+<body>
+
+<div class="demo-note">
+
+<h2>Что это</h2>
+<p>Эталон футера. Одна вёрстка на все страницы. Ниже — параметры, которые меняются от страницы к странице, и таблица подстановки. Сам футер отрисован в конце файла.</p>
+
+<h2>Что фиксировано и не меняется никогда</h2>
+<p>Обёртка <code>&lt;footer class="footer"&gt;</code>, сетка <code>.f-grid</code> на четыре колонки, первая колонка (логотип и реквизиты), четвёртая колонка «Связь», блок часов работы, низ <code>.f-bot</code> с копирайтом и юридическими ссылками. Копирайт без года. Рег. № <code>0835568020879</code>.</p>
+
+<h2>Параметр 1 — третья колонка</h2>
+<table>
+<tr><th>Страницы</th><th>Заголовок</th><th>Пункты</th></tr>
+<tr><td>главная, города, районы, каталог, карточка ЖК, застройщики, избранное, контакты</td><td>Недвижимость</td><td>Апартаменты · Виллы · Застройщики · Калькулятор · Контакты</td></tr>
+<tr><td>гид, статьи гида</td><td>Гид</td><td>Законы · Деньги и налоги · Проверка · Аренда · Словарь терминов</td></tr>
+<tr><td>управление</td><td>Управление</td><td>Тариф и статьи расходов · Сезон и загрузка · Пример отчёта · Контакты</td></tr>
+</table>
+<p style="margin-top:10px">Ссылки «Апартаменты» и «Виллы» подставляются по городу страницы: на Пхукете — <code>/ru/thailand/phuket/apartments/</code>, в Паттайе — <code>/ru/thailand/pattaya/apartments/</code>. На страницах вне города — Пхукет по умолчанию.</p>
+
+<h2>Параметр 2 — дисклеймер</h2>
+<table>
+<tr><th>Страницы</th><th>Текст</th></tr>
+<tr><td>каталог, карточка ЖК, застройщики, избранное, города, районы</td><td>Информация на сайте не является публичной офертой. Указаны стартовые цены застройщиков; они меняются по мере строительства.</td></tr>
+<tr><td>гид, статьи гида</td><td>Материалы раздела носят справочный характер и не являются юридической или налоговой консультацией. Условия сделки, ставки и требования проверяются по конкретному объекту на дату сделки.</td></tr>
+<tr><td>контакты, управление</td><td>Абзац про иллюстративный характер упоминаний дохода — <b>решение не принято</b>, зависит от судьбы блока доходности. Пока держим текст как на контактах сейчас.</td></tr>
+<tr><td>главная</td><td>Решение не принято. Сейчас дисклеймера нет вовсе.</td></tr>
+</table>
+
+<h2>Три места, ждущие твоего решения</h2>
+<table>
+<tr><th>Что</th><th>Сейчас в эталоне</th></tr>
+<tr><td>«Отвечаем в течение часа в рабочее время»</td><td>Оставлено как есть. В управлении стоит другая формулировка — «в рабочие часы, обычно в течение дня».</td></tr>
+<tr><td>Политика cookie и Настройки cookie</td><td>Оставлены в разметке. Кнопка «Настройки» без обработчика: баннера согласия на сайте нет.</td></tr>
+<tr><td>Карта сайта</td><td>Оставлена. Страницы <code>/ru/sitemap/</code> пока не существует.</td></tr>
+</table>
+
+<h2>Что изменилось против нынешних пяти версий</h2>
+<p>Все ссылки — настоящие адреса вместо <code>#</code>. Регистрационный номер ведёт на карточку DBD. Добавлены <code>:focus-visible</code> для клавиатуры, <code>rel="noopener"</code> на внешние ссылки, <code>aria-label</code> на разделы. Кнопка настроек cookie — <code>&lt;button&gt;</code>, а не ссылка.</p>
+
+</div>
+
+<div class="demo-sep">Ниже — сам футер</div>
+
+<!-- ═══════════════════════════════════════════════════════════════
+     ФУТЕР · единая версия
+     Параметры: [КОЛОНКА-3] и [ДИСКЛЕЙМЕР] — см. таблицы выше.
+     В примере: вариант «Недвижимость» + дисклеймер каталога.
+     ═══════════════════════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="f-grid">
+
+      <div>
+        <div class="f-logo">LAVA <span>PROPERTY.</span></div>
+        <div class="f-reg">
+          LAVA PROPERTY CO., LTD.<br>
+          рег. № <b>0835568020879</b><br>
+          Пхукет, Таиланд<br>
+          РУ · $
+        </div>
+      </div>
+
+      <nav class="f-col" aria-label="Разделы сайта">
+        <div class="f-h">Разделы</div>
+        <a href="/ru/thailand/phuket/">Пхукет</a>
+        <a href="/ru/thailand/pattaya/">Паттайя</a>
+        <a href="/ru/catalog/">Каталог</a>
+        <a href="/ru/management/">Управление</a>
+        <a href="/ru/guide/">Гид</a>
+      </nav>
+
+      <!-- [КОЛОНКА-3] — параметр -->
+      <nav class="f-col" aria-label="Недвижимость">
+        <div class="f-h">Недвижимость</div>
+        <a href="/ru/thailand/phuket/apartments/">Апартаменты</a>
+        <a href="/ru/thailand/phuket/villas/">Виллы</a>
+        <a href="/ru/thailand/developers/">Застройщики</a>
+        <a href="/ru/#calculator">Калькулятор</a>
+        <a href="/ru/contacts/">Контакты</a>
+      </nav>
+
+      <nav class="f-col" aria-label="Связь">
+        <div class="f-h">Связь</div>
+        <a href="https://t.me/LavaProperty" rel="noopener">Telegram</a>
+        <a href="https://wa.me/66618133387" rel="noopener">WhatsApp</a>
+        <a href="https://max.ru/" rel="noopener">MAX</a>
+        <a href="mailto:contact@lavaproperty.com">contact@lavaproperty.com</a>
+        <div class="f-when">
+          Ежедневно <b>9:00–20:00</b> (GMT+7)<br>
+          Отвечаем <b>в течение часа</b> в рабочее время
+        </div>
+      </nav>
+
+    </div>
+
+    <!-- [ДИСКЛЕЙМЕР] — параметр -->
+    <p class="f-disc">
+      Информация на сайте не является публичной офертой. Указаны стартовые цены застройщиков;
+      они меняются по мере строительства.
+    </p>
+
+    <div class="f-bot">
+      <span>© Lava Property Co., Ltd.</span>
+      <span class="f-legal">
+        <a href="/ru/privacy/">Политика конфиденциальности</a><span>·</span>
+        <a href="/ru/consent/">Согласие на обработку данных</a><span>·</span>
+        <a href="/ru/cookies/">Политика cookie</a><span>·</span>
+        <button type="button" id="cookiePrefs">Настройки cookie</button><span>·</span>
+        <a href="/ru/sitemap/">Карта сайта</a>
+      </span>
+    </div>
+
+  </div>
+</footer>
+
+</body>
+</html>

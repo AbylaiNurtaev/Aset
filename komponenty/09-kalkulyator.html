@@ -1,0 +1,291 @@
+<style>
+@media (max-width:900px){
+  .lp-b [style*="grid-template-columns"]{grid-template-columns:1fr !important;gap:28px !important}
+  .lp-b [style*="padding:64px 44px"]{padding:40px 20px 0 !important}
+  .lp-b h2{font-size:27px !important}
+}
+@media (max-width:640px){ .lp-b h2{font-size:23px !important} }
+.lp-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.q-tab{font-size:13.5px;background:none;border:0;border-bottom:1.5px solid transparent;padding:0 0 11px;font-family:inherit;cursor:pointer;color:#918E86}
+.q-tab[aria-selected="true"]{color:#2B2925;border-bottom-color:#0F5C43}
+.q-pick{font-family:inherit;font-size:12.5px;padding:8px 14px;border:0.5px solid #DEDCD4;border-radius:var(--radius);background:transparent;color:#2B2925;cursor:pointer;text-align:left}
+.q-pick[aria-pressed="true"]{background:#0F5C43;border-color:#0F5C43;color:#FFFFFF}
+.q-row{display:flex;justify-content:space-between;padding:7px 0;font-size:13.5px}
+.q-src{font-size:12.5px;color:#6B6864;line-height:1.9}
+</style>
+<div class="lp-b" style="padding:1rem 0">
+<p class="lp-sr">Калькулятор аренды: город, группа районов, цена, площадь, загрузка и комиссия управляющей компании. Показывает валовую аренду, расходы и то, что остаётся владельцу. Все допущения перечислены под расчётом.</p>
+
+<div style="background:#FAF9F6;border-radius:12px;overflow:hidden;font-family:var(--font-sans)">
+
+<div style="padding:64px 44px 0;max-width:640px">
+<div style="font-size:11.5px;color:#0F5C43;letter-spacing:.16em">КАЛЬКУЛЯТОР</div>
+<h2 style="font-family:var(--font-sans);font-size:38px;line-height:1.1;color:#2B2925;font-weight:400;letter-spacing:-.015em;margin:18px 0 0">Посчитайте на своих цифрах</h2>
+<div style="font-size:14.5px;color:#5F5C57;margin-top:18px;line-height:1.75">Подвигайте параметры — увидите, куда уходит разница. Все допущения перечислены под расчётом.</div>
+</div>
+
+<div style="padding:32px 44px 0;display:flex;gap:26px;flex-wrap:wrap;align-items:center" role="tablist" aria-label="Режим расчёта">
+<button class="q-tab" id="q-t1" role="tab" aria-selected="true" aria-controls="q-panel">Доход от аренды</button>
+<button class="q-tab" id="q-t2" role="tab" aria-selected="false" aria-controls="q-panel">Прирост к сдаче</button>
+</div>
+<div style="height:0.5px;background:#E3E1DA;margin:0 44px"></div>
+
+<div id="q-panel" style="display:grid;grid-template-columns:1fr 1fr;gap:44px;padding:40px 44px 0">
+
+<div>
+<div id="q-loc-w">
+<div style="margin-bottom:20px">
+<div style="font-size:13.5px;color:#5F5C57;margin-bottom:11px" id="q-city-l">Город</div>
+<div style="display:flex;gap:7px;flex-wrap:wrap" role="group" aria-labelledby="q-city-l">
+<button class="q-pick" data-city="phuket" aria-pressed="true">Пхукет</button>
+<button class="q-pick" data-city="pattaya" aria-pressed="false">Паттайя</button>
+</div>
+</div>
+
+<div style="margin-bottom:26px">
+<div style="font-size:13.5px;color:#5F5C57;margin-bottom:11px" id="q-grp-l">Группа районов</div>
+<div id="q-groups" style="display:flex;gap:7px;flex-wrap:wrap" role="group" aria-labelledby="q-grp-l"></div>
+<div id="q-grp-note" style="font-size:12px;color:#918E86;margin-top:9px;line-height:1.6"></div>
+</div>
+</div>
+
+<div style="margin-bottom:26px">
+<div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:11px">
+<label for="q-price" style="font-size:13.5px;color:#5F5C57">Цена объекта</label>
+<span id="q-price-out" style="font-size:15px;color:#2B2925">$150 000</span>
+</div>
+<input type="range" id="q-price" min="60000" max="600000" step="5000" value="150000" style="width:100%">
+</div>
+
+<div style="margin-bottom:26px">
+<div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:11px">
+<label for="q-area" style="font-size:13.5px;color:#5F5C57">Площадь</label>
+<span id="q-area-out" style="font-size:15px;color:#2B2925">42 м²</span>
+</div>
+<input type="range" id="q-area" min="25" max="200" step="1" value="42" style="width:100%">
+<div id="q-perm" style="font-size:12px;color:#918E86;margin-top:8px"></div>
+</div>
+
+<div id="q-occ-w" style="margin-bottom:26px">
+<div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:11px">
+<label for="q-occ" style="font-size:13.5px;color:#5F5C57">Годовая загрузка</label>
+<span id="q-occ-out" style="font-size:15px;color:#2B2925">66%</span>
+</div>
+<input type="range" id="q-occ" min="35" max="85" step="1" value="66" style="width:100%">
+<div id="q-occ-note" style="font-size:12px;color:#918E86;margin-top:8px"></div>
+</div>
+
+<div id="q-mg-w">
+<div style="font-size:13.5px;color:#5F5C57;margin-bottom:11px" id="q-mg-l">Комиссия управляющей компании</div>
+<div style="display:flex;gap:7px;flex-wrap:wrap" role="group" aria-labelledby="q-mg-l">
+<button class="q-pick" data-mgmt="20" aria-pressed="false">20%</button>
+<button class="q-pick" data-mgmt="25" aria-pressed="true">25%</button>
+<button class="q-pick" data-mgmt="30" aria-pressed="false">30%</button>
+</div>
+</div>
+
+<div id="q-gr-w" style="display:none">
+<div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:11px">
+<label for="q-growth" style="font-size:13.5px;color:#5F5C57">Рост цены к сдаче</label>
+<span id="q-growth-out" style="font-size:15px;color:#2B2925">15%</span>
+</div>
+<input type="range" id="q-growth" min="0" max="30" step="1" value="15" style="width:100%">
+<div style="display:flex;justify-content:space-between;align-items:baseline;margin:24px 0 11px">
+<label for="q-down" style="font-size:13.5px;color:#5F5C57">Внесено до сдачи</label>
+<span id="q-down-out" style="font-size:15px;color:#2B2925">50%</span>
+</div>
+<input type="range" id="q-down" min="20" max="100" step="5" value="50" style="width:100%">
+</div>
+</div>
+
+<div style="background:#FFFFFF;border:0.5px solid #E3E1DA;border-radius:12px;padding:28px 30px" aria-live="polite">
+<div id="q-label" style="font-size:11.5px;color:#918E86;letter-spacing:.1em">ОСТАЁТСЯ ВЛАДЕЛЬЦУ</div>
+<div id="q-main" style="font-family:var(--font-sans);font-size:44px;color:#0F5C43;font-weight:400;line-height:1;margin-top:13px">—</div>
+<div id="q-sub" style="font-size:14px;color:#6B6864;margin-top:8px"></div>
+
+<div id="q-bar" style="display:flex;height:8px;border-radius:4px;overflow:hidden;margin-top:24px">
+<div id="q-b1" style="background:#0F5C43;width:0"></div>
+<div id="q-b2" style="background:#8FB3A5;width:0"></div>
+<div id="q-b3" style="background:#DEDCD4;width:0"></div>
+</div>
+<div id="q-leg" style="display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;font-size:11.5px;color:#918E86">
+<span><span style="display:inline-block;width:8px;height:8px;border-radius:2px;background:#0F5C43;margin-right:5px"></span>вам</span>
+<span><span style="display:inline-block;width:8px;height:8px;border-radius:2px;background:#8FB3A5;margin-right:5px"></span>управляющей компании</span>
+<span><span style="display:inline-block;width:8px;height:8px;border-radius:2px;background:#DEDCD4;margin-right:5px"></span>содержание</span>
+</div>
+
+<div id="q-rows" style="border-top:0.5px solid #EDEBE4;margin-top:24px;padding-top:15px"></div>
+<div id="q-warn" style="font-size:12px;color:#6B6864;margin-top:16px;line-height:1.65;display:none"></div>
+</div>
+
+</div>
+
+<div style="padding:36px 44px 0">
+<details style="border-top:0.5px solid #E3E1DA;padding-top:18px">
+<summary style="font-size:13px;color:#0F5C43;cursor:pointer">Исходные допущения расчёта</summary>
+<div class="q-src" style="margin-top:14px;max-width:740px">
+Группы районов и ставки за м² в сутки — ориентиры, а не ставка конкретного комплекса. Пхукет: премиальный запад (Банг Тао, Сурин, Камала, Лаян) $2,18; Патонг $1,51; Карон и Ката $1,40; юг и север (Равай, Найянг, Май Кхао) $1,23. Паттайя: север первой линии (Вонгамат, Наклуа) $1,53; центр и холм (Центральная, Пратамнак) $1,26; Джомтьен и На Джомтьен $1,10; восток и юг (Восточная, Банг Сарай) $1,00.<br>
+Загрузка при выборе группы подставляется типичная и дальше меняется вручную.<br>
+Содержание и sinking fund: 1 150 ฿ за м² в год. Курс бата — из ответа API на дату расчёта.<br>
+Не учтены: налоги, мебель, переоформление и разовый взнос при покупке.<br>
+Рейтинга привлекательности районов мы не составляем: проверить его по открытым данным нельзя, а собственный балл читался бы как обещание. Группы описывают модель сдачи, а не оценку.<br>
+По конкретному объекту считаем отдельно — с реальной ставкой комплекса и графиком платежей.
+</div>
+</details>
+</div>
+
+<div style="padding:32px 44px 64px">
+<a href="/ru/contacts/" style="font-size:13.5px;color:#FFFFFF;background:#0F5C43;padding:12px 24px;border-radius:var(--radius);text-decoration:none;display:inline-block">Посчитать по конкретному объекту</a>
+</div>
+
+</div>
+</div>
+
+<script>
+(function(){
+  var FX = 0.029;
+  var GROUPS = {
+    phuket: [
+      {k:'west',   n:'Премиальный запад', rate:2.18, occ:62, per:[4200,6500], note:'Банг Тао, Сурин, Камала, Лаян. Ставка выше всех, вход тоже.'},
+      {k:'patong', n:'Патонг',            rate:1.51, occ:74, per:[3200,4600], note:'Загрузка самая высокая на острове, ставка средняя.'},
+      {k:'karon',  n:'Карон и Ката',      rate:1.4, occ:66, per:[3000,4300], note:'Пляжный юг, сезонность выражена резче.'},
+      {k:'south',  n:'Юг и север',        rate:1.23, occ:58, per:[2600,3900], note:'Равай, Найянг, Май Кхао. Чаще долгосрочная аренда.'}
+    ],
+    pattaya: [
+      {k:'north',  n:'Север, первая линия', rate:1.53, occ:60, per:[3000,4500], note:'Вонгамат, Наклуа. Дороже вход, вода чище, спрос семейный.'},
+      {k:'center', n:'Центр и холм',        rate:1.26, occ:70, per:[2600,3800], note:'Центральная, Пратамнак. Максимальная проходимость.'},
+      {k:'jomtien',n:'Джомтьен',            rate:1.1, occ:64, per:[2300,3400], note:'Джомтьен и На Джомтьен. Самый большой объём предложения.'},
+      {k:'east',   n:'Восток и юг',         rate:1.0, occ:56, per:[1900,2900], note:'Восточная, Банг Сарай. Ниже вход, длинные контракты.'}
+    ]
+  };
+
+  var mode = 1, city = 'phuket', grp = GROUPS.phuket[2], mgmt = 25;
+  var $ = function(id){ return document.getElementById(id) };
+  var money = function(n){ return '$' + Math.round(n).toLocaleString('ru-RU').replace(/\u00A0/g,' ') };
+  var row = function(a,b){ return '<div class="q-row"><span style="color:#6B6864">'+a+'</span><span style="color:#2B2925">'+b+'</span></div>' };
+
+  function drawGroups(){
+    var box = $('q-groups');
+    box.innerHTML = '';
+    GROUPS[city].forEach(function(g){
+      var b = document.createElement('button');
+      b.className = 'q-pick';
+      b.textContent = g.n;
+      b.setAttribute('data-group', g.k);
+      b.setAttribute('aria-pressed', String(g.k === grp.k));
+      b.addEventListener('click', function(){
+        grp = g;
+        $('q-occ').value = g.occ;
+        drawGroups(); calc();
+      });
+      box.appendChild(b);
+    });
+    $('q-grp-note').textContent = grp.note;
+  }
+
+  function setCity(c){
+    city = c;
+    grp = GROUPS[c][0];
+    $('q-occ').value = grp.occ;
+    document.querySelectorAll('[data-city]').forEach(function(b){
+      b.setAttribute('aria-pressed', String(b.getAttribute('data-city') === c));
+    });
+    drawGroups(); calc();
+  }
+
+  function calc(){
+    var price = Number($('q-price').value);
+    var area  = Number($('q-area').value);
+    $('q-price-out').textContent = money(price);
+    $('q-area-out').textContent  = area + ' м²';
+
+    var perM = price / area;
+    $('q-perm').textContent = 'Это ' + money(perM) + ' за м². В этой группе обычно ' +
+      money(grp.per[0]) + '\u2009\u2013\u2009' + money(grp.per[1]);
+    var odd = perM < grp.per[0] * 0.7 || perM > grp.per[1] * 1.3;
+
+    if(mode === 1){
+      var occ = Number($('q-occ').value);
+      $('q-occ-out').textContent = occ + '%';
+      $('q-occ-note').textContent = 'Типичная для группы — ' + grp.occ + '%';
+
+      var gross = area * grp.rate * 365 * (occ/100);
+      var fee   = gross * mgmt/100;
+      var mnt   = area * 1150 * FX;
+      var net   = gross - fee - mnt;
+
+      $('q-label').textContent = 'ОСТАЁТСЯ ВЛАДЕЛЬЦУ';
+      $('q-main').textContent  = money(net) + ' в год';
+      $('q-sub').textContent   = 'это ' + (net/price*100).toFixed(1).replace('.',',') +
+                                 '% от цены объекта, валовая — ' + (gross/price*100).toFixed(1).replace('.',',') + '%';
+
+      var t = gross || 1;
+      $('q-b1').style.width = Math.max(0, net/t*100) + '%';
+      $('q-b2').style.width = (fee/t*100) + '%';
+      $('q-b3').style.width = (mnt/t*100) + '%';
+      $('q-leg').style.display = 'flex';
+      $('q-bar').style.display = 'flex';
+      $('q-rows').innerHTML =
+        row('Суточная ставка', money(area * grp.rate)) +
+        row('Валовая аренда за год', money(gross)) +
+        row('Комиссия управляющей компании', '\u2212' + money(fee)) +
+        row('Содержание и sinking fund', '\u2212' + money(mnt)) +
+        '<div class="q-row" style="border-top:0.5px solid #EDEBE4;margin-top:6px;padding-top:9px"><span style="color:#2B2925">Остаётся</span><span style="color:#2B2925">' + money(net) + '</span></div>';
+
+      $('q-warn').style.display = odd ? 'block' : 'none';
+      if(odd) $('q-warn').textContent = 'Цена за метр далеко за пределами обычной для этой группы — проверьте цену и площадь.';
+    } else {
+      var g = Number($('q-growth').value), d = Number($('q-down').value);
+      $('q-growth-out').textContent = g + '%';
+      $('q-down-out').textContent   = d + '%';
+      var gain = price * g/100, paid = price * d/100;
+
+      $('q-label').textContent = 'ПРИРОСТ СТОИМОСТИ К СДАЧЕ';
+      $('q-main').textContent  = money(gain);
+      $('q-sub').textContent   = 'при внесённых до сдачи ' + money(paid);
+
+      $('q-leg').style.display = 'none';
+      $('q-bar').style.display = 'none';
+      $('q-rows').innerHTML =
+        row('Цена при покупке', money(price)) +
+        row('Цена к сдаче при росте ' + g + '%', money(price + gain)) +
+        row('Внесено до сдачи', money(paid));
+
+      $('q-warn').style.display = 'block';
+      $('q-warn').textContent = 'Рост цены задаёте вы сами — это допущение, а не прогноз. Застройщик не обязан повышать цену, и на вторичном рынке она может оказаться ниже.';
+    }
+  }
+
+  function setMode(m){
+    mode = m;
+    $('q-t1').setAttribute('aria-selected', String(m === 1));
+    $('q-t2').setAttribute('aria-selected', String(m === 2));
+    $('q-occ-w').style.display = m === 1 ? 'block' : 'none';
+    $('q-mg-w').style.display  = m === 1 ? 'block' : 'none';
+    $('q-loc-w').style.display = m === 1 ? 'block' : 'none';
+    $('q-gr-w').style.display  = m === 2 ? 'block' : 'none';
+    calc();
+  }
+
+  $('q-t1').addEventListener('click', function(){ setMode(1) });
+  $('q-t2').addEventListener('click', function(){ setMode(2) });
+  document.querySelectorAll('[data-city]').forEach(function(b){
+    b.addEventListener('click', function(){ setCity(b.getAttribute('data-city')) });
+  });
+  document.querySelectorAll('[data-mgmt]').forEach(function(b){
+    b.addEventListener('click', function(){
+      mgmt = Number(b.getAttribute('data-mgmt'));
+      document.querySelectorAll('[data-mgmt]').forEach(function(x){
+        x.setAttribute('aria-pressed', String(Number(x.getAttribute('data-mgmt')) === mgmt));
+      });
+      calc();
+    });
+  });
+  ['q-price','q-area','q-occ','q-growth','q-down'].forEach(function(id){
+    $(id).addEventListener('input', calc);
+  });
+
+  drawGroups();
+  calc();
+})();
+</script>
